@@ -13,12 +13,12 @@ open_weights = true
 reasoning_options = []
 
 [cost]
-input = 0.571
-output = 2.286
+input = 0.5
+output = 2.18
 
 [limit]
 context = 163_840
-output = 32_000
+output = 147_456
 
 [modalities]
 input = ["text"]
