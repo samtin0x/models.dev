@@ -20,8 +20,8 @@ output = 2.7
 cache_read = 0.1
 
 [limit]
-context = 1_000_000
-output = 64_000
+context = 262_144
+output = 32_768
 
 [modalities]
 input = ["text", "image", "video"]

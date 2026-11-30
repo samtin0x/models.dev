@@ -1,27 +1,24 @@
-name = "Nex-N2.5-Pro"
+name = "Ling 3.2 Air"
 description = "Multimodal reasoning model for visual analysis, planning, and tool use"
-family = "agi"
-release_date = "2026-09-08"
-last_updated = "2026-09-08"
+family = "ling"
+release_date = "2026-11-25"
+last_updated = "2026-11-25"
 attachment = true
 reasoning = true
 temperature = true
 tool_call = true
-structured_output = true
+structured_output = false
 open_weights = true
-
-[[reasoning_options]]
-type = "effort"
-values = ["none", "medium", "high"]
+reasoning_options = []
 
 [cost]
-input = 0.075
-output = 0.25
-cache_read = 0.015
+input = 0.5
+output = 1
+cache_read = 0.05
 
 [limit]
 context = 262_144
-output = 235_929
+output = 32_768
 
 [modalities]
 input = ["text", "image"]

@@ -1,0 +1,28 @@
+name = "Kimi Pro Latest"
+description = "Kimi multimodal agent model for visual understanding, coding, and planning"
+family = "kimi"
+release_date = "2026-11-30"
+last_updated = "2026-11-30"
+attachment = true
+reasoning = true
+temperature = true
+tool_call = true
+structured_output = true
+open_weights = false
+
+[[reasoning_options]]
+type = "effort"
+values = ["none", "low", "high", "max"]
+
+[cost]
+input = 0.2403
+output = 8.1523
+cache_read = 0.2
+
+[limit]
+context = 1_048_576
+output = 943_718
+
+[modalities]
+input = ["text", "image", "video"]
+output = ["text"]
