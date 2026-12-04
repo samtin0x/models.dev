@@ -1,0 +1,28 @@
+name = "Qwen4 35B A3B"
+description = "Qwen vision-language model for visual reasoning, documents, and agent tasks"
+family = "qwen"
+release_date = "2026-12-04"
+last_updated = "2026-12-04"
+attachment = true
+reasoning = true
+temperature = true
+tool_call = true
+structured_output = true
+open_weights = true
+
+[[reasoning_options]]
+type = "effort"
+values = ["none", "low", "high", "xhigh"]
+
+[cost]
+input = 0.06
+output = 0.36
+cache_read = 0.003
+
+[limit]
+context = 1_048_576
+output = 65_536
+
+[modalities]
+input = ["text", "image", "video"]
+output = ["text"]
