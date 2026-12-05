@@ -1,0 +1,27 @@
+name = "Tinsel Alpha"
+description = "Multimodal reasoning model for visual analysis, planning, and tool use"
+family = "alpha"
+release_date = "2026-12-04"
+last_updated = "2026-12-04"
+attachment = true
+reasoning = true
+temperature = true
+tool_call = true
+structured_output = true
+open_weights = false
+
+[[reasoning_options]]
+type = "effort"
+values = ["max"]
+
+[cost]
+input = 0
+output = 0
+
+[limit]
+context = 1_048_576
+output = 943_718
+
+[modalities]
+input = ["text", "image", "video", "pdf", "audio"]
+output = ["text"]
