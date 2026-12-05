@@ -1,0 +1,30 @@
+name = "Claude Mythos 5.1"
+description = "Claude model for careful reasoning, writing, coding, and tool use"
+family = "claude-mythos"
+release_date = "2026-10-29"
+last_updated = "2026-10-29"
+attachment = true
+reasoning = true
+temperature = false
+tool_call = true
+structured_output = true
+knowledge = "2026-06-01"
+open_weights = false
+
+[[reasoning_options]]
+type = "effort"
+values = ["low", "medium", "high", "xhigh", "max"]
+
+[cost]
+input = 10
+output = 50
+cache_read = 0.25
+cache_write = 12.5
+
+[limit]
+context = 1_000_000
+output = 128_000
+
+[modalities]
+input = ["text", "image", "pdf"]
+output = ["text"]

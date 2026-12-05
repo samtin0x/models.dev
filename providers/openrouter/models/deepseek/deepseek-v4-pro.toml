@@ -8,9 +8,9 @@ type = "effort"
 values = ["none", "high", "xhigh"]
 
 [cost]
-input = 0.77754
-output = 1.571
-cache_read = 0.2
+input = 0.58488
+output = 1.5216
+cache_read = 0.22
 
 [limit]
 context = 1_048_576
