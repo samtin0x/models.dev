@@ -16,7 +16,7 @@ values = ["none", "low", "high", "max"]
 
 [cost]
 input = 0.253
-output = 8.8
+output = 8.1
 cache_read = 0.18
 
 [limit]
