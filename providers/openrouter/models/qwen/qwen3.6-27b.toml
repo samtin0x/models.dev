@@ -5,7 +5,7 @@ type = "toggle"
 
 [cost]
 input = 0.25
-output = 2
+output = 2.43
 cache_read = 0.025
 
 [modalities]

@@ -1,0 +1,25 @@
+name = "Gemma 4 26B A4B  (TEE)"
+description = "Open Gemma instruction model for efficient chat and self-hosted deployments"
+family = "gemma"
+release_date = "2026-04-03"
+last_updated = "2026-04-03"
+attachment = true
+reasoning = true
+temperature = true
+tool_call = true
+structured_output = true
+open_weights = true
+reasoning_options = []
+
+[cost]
+input = 0.045
+output = 0.165
+cache_read = 0.0045
+
+[limit]
+context = 262_144
+output = 65_536
+
+[modalities]
+input = ["image", "text", "video"]
+output = ["text"]

@@ -1,0 +1,25 @@
+name = "GLM 5.1 (TEE)"
+description = "Flagship GLM model for hybrid reasoning, coding, and agentic engineering"
+family = "glm"
+release_date = "2026-04-07"
+last_updated = "2026-04-07"
+attachment = false
+reasoning = true
+temperature = true
+tool_call = true
+structured_output = true
+open_weights = true
+reasoning_options = []
+
+[cost]
+input = 0.85
+output = 2.75
+cache_read = 0.085
+
+[limit]
+context = 202_752
+output = 65_535
+
+[modalities]
+input = ["text"]
+output = ["text"]
