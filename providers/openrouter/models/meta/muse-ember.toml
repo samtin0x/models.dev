@@ -18,10 +18,11 @@ values = ["minimal", "low", "medium", "high", "xhigh", "max"]
 input = 0.1
 output = 0.5
 cache_read = 0.004
+cache_write = 0.125
 
 [limit]
 context = 1_048_576
-output = 524_288
+output = 943_718
 
 [modalities]
 input = ["text", "image", "video", "pdf", "audio"]
