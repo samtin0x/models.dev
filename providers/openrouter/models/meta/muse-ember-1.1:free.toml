@@ -1,8 +1,8 @@
-name = "Tinsel Alpha"
-description = "Multimodal reasoning model for visual analysis, planning, and tool use"
-family = "alpha"
-release_date = "2026-12-04"
-last_updated = "2026-12-04"
+name = "Muse Ember 1.1 (free)"
+description = "Open Llama multimodal model for image understanding and text reasoning"
+family = "muse"
+release_date = "2026-12-08"
+last_updated = "2026-12-08"
 attachment = true
 reasoning = true
 temperature = true
@@ -12,7 +12,7 @@ open_weights = false
 
 [[reasoning_options]]
 type = "effort"
-values = ["max"]
+values = ["minimal", "low", "medium", "high", "xhigh", "max"]
 
 [cost]
 input = 0
@@ -20,7 +20,7 @@ output = 0
 
 [limit]
 context = 1_048_576
-output = 943_718
+output = 524_288
 
 [modalities]
 input = ["text", "image", "video", "pdf", "audio"]

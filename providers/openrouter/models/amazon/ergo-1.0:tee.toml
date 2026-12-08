@@ -1,0 +1,28 @@
+name = "Amazon Ergo (TEE)"
+description = "Reasoning model for deliberate analysis, multi-step problem solving, and tool use"
+release_date = "2026-12-01"
+last_updated = "2026-12-01"
+attachment = false
+reasoning = true
+temperature = true
+tool_call = true
+structured_output = true
+open_weights = true
+reasoning_options = []
+
+[cost]
+input = 0.765
+output = 2.385
+cache_read = 0.025628
+discount = 0.1
+input_list = 0.85
+output_list = 2.65
+cache_read_list = 0.028476
+
+[limit]
+context = 1_048_576
+output = 131_072
+
+[modalities]
+input = ["text"]
+output = ["text"]

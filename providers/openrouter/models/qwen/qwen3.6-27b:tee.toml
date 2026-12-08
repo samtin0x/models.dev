@@ -1,0 +1,25 @@
+name = "Qwen3.6 27B (TEE)"
+description = "Qwen vision-language model for visual reasoning, documents, and agent tasks"
+family = "qwen3.6"
+release_date = "2026-04-27"
+last_updated = "2026-04-27"
+attachment = true
+reasoning = true
+temperature = true
+tool_call = true
+structured_output = true
+open_weights = true
+reasoning_options = []
+
+[cost]
+input = 0.249
+output = 2.43
+cache_read = 0.0249
+
+[limit]
+context = 262_144
+output = 65_536
+
+[modalities]
+input = ["text", "image", "video"]
+output = ["text"]
