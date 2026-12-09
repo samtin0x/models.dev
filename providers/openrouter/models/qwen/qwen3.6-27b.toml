@@ -6,7 +6,7 @@ type = "toggle"
 [cost]
 input = 0.249
 output = 2.43
-cache_read = 0.0249
+cache_read = 0.09462
 
 [modalities]
 input = ["text", "image", "video"]

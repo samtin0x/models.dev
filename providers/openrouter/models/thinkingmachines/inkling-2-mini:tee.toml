@@ -16,7 +16,7 @@ values = ["none", "minimal", "low", "medium", "high", "max"]
 [cost]
 input = 0.0241
 output = 0.0965
-cache_read = 0.00241
+cache_read = 0.006989
 
 [limit]
 context = 262_144
