@@ -13,7 +13,7 @@ reasoning_options = []
 
 [cost]
 input = 0.18
-output = 1.5
+output = 1.725
 cache_read = 0.018
 
 [limit]
