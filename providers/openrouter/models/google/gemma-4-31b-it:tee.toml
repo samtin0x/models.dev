@@ -12,13 +12,13 @@ open_weights = true
 reasoning_options = []
 
 [cost]
-input = 0.1104
+input = 0.096
 output = 0.296
-cache_read = 0.065136
+cache_read = 0.05664
 discount = 0.2
-input_list = 0.138
+input_list = 0.12
 output_list = 0.37
-cache_read_list = 0.08142
+cache_read_list = 0.0708
 
 [limit]
 context = 131_072
