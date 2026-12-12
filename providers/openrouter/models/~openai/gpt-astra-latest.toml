@@ -32,5 +32,5 @@ context = 1_050_000
 output = 128_000
 
 [modalities]
-input = ["pdf", "image", "text"]
+input = ["pdf", "image", "text", "audio"]
 output = ["text"]

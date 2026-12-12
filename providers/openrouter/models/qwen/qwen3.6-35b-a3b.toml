@@ -4,9 +4,9 @@ base_model = "alibaba/qwen3.6-35b-a3b"
 type = "toggle"
 
 [cost]
-input = 0.113
-output = 0.848
-cache_read = 0.102
+input = 0.116
+output = 0.869
+cache_read = 0.104
 
 [modalities]
 input = ["text", "image", "video"]

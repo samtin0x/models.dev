@@ -7,9 +7,9 @@ type = "effort"
 values = ["none", "minimal", "low", "medium", "high", "max"]
 
 [cost]
-input = 1.25
-output = 5.0625
-cache_read = 0.2125
+input = 1.2
+output = 5
+cache_read = 0.27
 
 [limit]
-output = 471_859
+output = 262_144
