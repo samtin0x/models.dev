@@ -15,10 +15,10 @@ type = "effort"
 values = ["none", "minimal", "low", "medium", "high", "xhigh", "max"]
 
 [cost]
-input = 0.01
-output = 0.04
-cache_read = 0.001
-discount = 0.9
+input = 0.03
+output = 0.12
+cache_read = 0.003
+discount = 0.7
 input_list = 0.1
 output_list = 0.4
 cache_read_list = 0.01

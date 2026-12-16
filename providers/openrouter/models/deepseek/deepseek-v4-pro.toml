@@ -8,8 +8,8 @@ type = "effort"
 values = ["none", "high", "xhigh"]
 
 [cost]
-input = 0.62713
-output = 1.591
+input = 0.59164
+output = 1.5239
 cache_read = 0.22
 
 [limit]
