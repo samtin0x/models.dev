@@ -6,7 +6,7 @@ last_updated = "2026-12-15"
 attachment = true
 reasoning = true
 temperature = true
-tool_call = false
+tool_call = true
 structured_output = true
 open_weights = true
 
