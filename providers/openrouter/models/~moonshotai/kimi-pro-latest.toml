@@ -15,9 +15,9 @@ type = "effort"
 values = ["none", "low", "high", "max"]
 
 [cost]
-input = 0.21
+input = 0.207
 output = 8.1
-cache_read = 0.18
+cache_read = 0.178
 
 [limit]
 context = 1_048_576
