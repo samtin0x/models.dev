@@ -12,13 +12,13 @@ open_weights = true
 reasoning_options = []
 
 [cost]
-input = 0.04
-output = 0.146
-cache_read = 0.0108
+input = 0.032
+output = 0.117
+cache_read = 0.00864
 
 [limit]
 context = 262_144
-output = 65_536
+output = 235_929
 
 [modalities]
 input = ["image", "text", "video"]

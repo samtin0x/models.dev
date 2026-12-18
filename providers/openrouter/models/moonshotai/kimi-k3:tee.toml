@@ -1,0 +1,28 @@
+name = "Kimi K3 (TEE)"
+description = "Kimi multimodal agent model for visual understanding, coding, and planning"
+family = "kimi-k3"
+release_date = "2026-07-16"
+last_updated = "2026-07-16"
+attachment = true
+reasoning = true
+temperature = true
+tool_call = true
+structured_output = true
+open_weights = true
+
+[[reasoning_options]]
+type = "effort"
+values = ["none", "low", "high", "max"]
+
+[cost]
+input = 1.85
+output = 9.5
+cache_read = 0.140045
+
+[limit]
+context = 1_048_576
+output = 65_535
+
+[modalities]
+input = ["text", "image", "video"]
+output = ["text"]

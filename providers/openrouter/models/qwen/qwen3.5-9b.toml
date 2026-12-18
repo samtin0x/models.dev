@@ -4,9 +4,9 @@ base_model = "alibaba/qwen3.5-9b"
 type = "toggle"
 
 [cost]
-input = 0.061
-output = 0.09
-cache_read = 0.055
+input = 0.05
+output = 0.073
+cache_read = 0.045
 
 [limit]
 output = 40_960
