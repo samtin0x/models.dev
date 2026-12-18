@@ -1,0 +1,29 @@
+name = "Gemini Helium"
+description = "Gemini multimodal model for text, image, audio, video, and document tasks"
+family = "gemini"
+release_date = "2026-12-18"
+last_updated = "2026-12-18"
+attachment = true
+reasoning = true
+temperature = true
+tool_call = true
+structured_output = true
+open_weights = false
+
+[[reasoning_options]]
+type = "effort"
+values = ["minimal", "low", "medium", "high", "xhigh"]
+
+[cost]
+input = 1.5
+output = 7.5
+reasoning = 7.5
+cache_read = 0.075
+
+[limit]
+context = 1_048_576
+output = 65_536
+
+[modalities]
+input = ["audio", "pdf", "image", "text", "video"]
+output = ["text"]

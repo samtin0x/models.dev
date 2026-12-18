@@ -1,8 +1,8 @@
-name = "Gemini Hydrogen Latest"
+name = "Gemini Helium Latest"
 description = "Gemini multimodal model for text, image, audio, video, and document tasks"
 family = "gemini"
-release_date = "2026-11-30"
-last_updated = "2026-11-30"
+release_date = "2026-12-18"
+last_updated = "2026-12-18"
 attachment = true
 reasoning = true
 temperature = true
@@ -12,18 +12,17 @@ open_weights = false
 
 [[reasoning_options]]
 type = "effort"
-values = ["low", "medium", "high", "xhigh"]
+values = ["minimal", "low", "medium", "high", "xhigh"]
 
 [cost]
 input = 1.5
 output = 7.5
 reasoning = 7.5
 cache_read = 0.075
-cache_write = 0.083333
 
 [limit]
 context = 1_048_576
-output = 943_718
+output = 65_536
 
 [modalities]
 input = ["audio", "pdf", "image", "text", "video"]
