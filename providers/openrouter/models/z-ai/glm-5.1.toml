@@ -5,9 +5,10 @@ reasoning_options = []
 field = "reasoning_content"
 
 [cost]
-input = 1.4
-output = 4.4
-cache_read = 0.26
+input = 0.94
+output = 2.95
+cache_read = 0.17014
 
 [limit]
 context = 204_800
+output = 65_535
