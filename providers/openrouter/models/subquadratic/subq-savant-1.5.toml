@@ -1,0 +1,27 @@
+name = "SubQ Savant 1.5"
+description = "Multimodal reasoning model for visual analysis, planning, and tool use"
+release_date = "2026-12-21"
+last_updated = "2026-12-21"
+attachment = true
+reasoning = true
+temperature = false
+tool_call = true
+structured_output = true
+open_weights = false
+
+[[reasoning_options]]
+type = "effort"
+values = ["minimal", "low", "medium", "high", "xhigh", "max"]
+
+[cost]
+input = 0.05
+output = 0.25
+cache_read = 0.005
+
+[limit]
+context = 4_194_304
+output = 32_768
+
+[modalities]
+input = ["text", "image", "pdf"]
+output = ["text"]

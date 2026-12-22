@@ -1,0 +1,33 @@
+name = "GPT-6.2 Cyber"
+description = "GPT model for general reasoning, writing, coding, and tool-assisted tasks"
+family = "gpt"
+release_date = "2026-12-21"
+last_updated = "2026-12-21"
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+structured_output = true
+open_weights = false
+reasoning_options = []
+
+[cost]
+input = 40
+output = 200
+cache_read = 2
+cache_write = 50
+
+[[cost.tiers]]
+tier = { type = "context", size = 272_000 }
+input = 80
+output = 300
+cache_read = 4
+cache_write = 100
+
+[limit]
+context = 1_050_000
+output = 128_000
+
+[modalities]
+input = ["text"]
+output = ["text"]
