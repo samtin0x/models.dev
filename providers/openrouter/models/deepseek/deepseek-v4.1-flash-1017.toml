@@ -17,11 +17,7 @@ values = ["none", "low", "high", "max"]
 [cost]
 input = 0.098
 output = 0.294
-cache_read = 0.00294
-discount = 0.51
-input_list = 0.2
-output_list = 0.6
-cache_read_list = 0.006
+cache_read = 0.0029
 
 [limit]
 context = 1_048_576

@@ -9,9 +9,9 @@ values = ["none", "medium", "high"]
 type = "budget_tokens"
 
 [cost]
-input = 0.3
-output = 1.2
-cache_read = 0.06
+input = 0.25
+output = 2
+cache_read = 0.1
 
 [limit]
 context = 262_144
