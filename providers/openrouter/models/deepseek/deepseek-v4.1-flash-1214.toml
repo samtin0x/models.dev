@@ -15,13 +15,13 @@ type = "effort"
 values = ["none", "low", "high", "max"]
 
 [cost]
-input = 0.012
-output = 0.12
-cache_read = 0.01
+input = 0.02
+output = 0.1
+cache_read = 0.018
 
 [limit]
 context = 1_048_576
-output = 262_144
+output = 943_718
 
 [modalities]
 input = ["text", "image"]
