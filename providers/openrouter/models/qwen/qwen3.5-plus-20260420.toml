@@ -21,12 +21,14 @@ max = 81_920
 [cost]
 input = 0.3
 output = 1.8
+cache_read = 0.03
 cache_write = 0.375
 
 [[cost.tiers]]
 tier = { type = "context", size = 256_000 }
 input = 0.375
 output = 2.25
+cache_read = 0.0375
 cache_write = 0.46875
 
 [limit]

@@ -11,10 +11,17 @@ max = 81_920
 [cost]
 input = 0.1875
 output = 1.125
+cache_read = 0.01875
 cache_write = 0.234375
+discount = 0.25
+input_list = 0.25
+output_list = 1.5
+cache_read_list = 0.025
+cache_write_list = 0.3125
 
 [[cost.tiers]]
 tier = { type = "context", size = 256_000 }
 input = 0.75
 output = 3
+cache_read = 0.075
 cache_write = 0.9375
