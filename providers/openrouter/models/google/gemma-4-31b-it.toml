@@ -4,9 +4,9 @@ base_model = "google/gemma-4-31b-it"
 type = "toggle"
 
 [cost]
-input = 0.103
-output = 0.173
-cache_read = 0.052
+input = 0.079
+output = 0.132
+cache_read = 0.039
 
 [limit]
 output = 16_384
