@@ -10,9 +10,9 @@ structured_output = false
 open_weights = true
 
 [cost]
-input = 1
-output = 5
-cache_read = 0.1
+input = 0.5
+output = 2.5
+cache_read = 0.05
 
 [limit]
 context = 1_048_576
